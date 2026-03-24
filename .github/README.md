@@ -36,7 +36,7 @@ This was made using the Ninja Forms Plugin. Fairly normal contact form with the 
 * [Docker](https://www.docker.com/)
 * [Git](https://git-scm.com/)
 * [Github](https://github.com/)
-* [PHPCS](https://github.com/squizlabs/PHP_CodeSniffer)
+* [PHPCS](https://github.com/PHPCSStandards/PHP_CodeSniffer)
 * [EditorConfig](https://editorconfig.org/)
 
 **WordPress**
